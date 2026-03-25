@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Surprise for Maya 💛</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Welcome / Surprise Screen -->
+<div id="welcome-screen">
+  <h1>Surprise xa la Maya! 💛</h1>
+  <p>Tap here to see your surprise!</p>
+  <button id="surprise-btn">💛 Surprise! 💛</button>
+</div>
+
+<!-- Main Surprise Screen -->
+<div id="surprise-screen" class="hidden">
+
+  <!-- Background animations -->
+  <div id="sunset-bg"></div>
+  <div id="mountains"></div>
+  <div id="river"></div>
+  <div id="birds-container"></div>
+  <canvas id="confetti-canvas"></canvas>
+  
+  <!-- Lyrics + Photos -->
+  <div id="lyrics-photos-container">
+    <div id="lyrics"></div>
+    <div class="photo-carousel">
+      <img src="photo1.jpg" class="photo" alt="Us">
+      <img src="photo2.jpg" class="photo" alt="Us">
+      <img src="photo3.jpg" class="photo" alt="Us">
+      <img src="photo4.jpg" class="photo" alt="Us">
+    </div>
+  </div>
+</div>
+
+<!-- Final Slide -->
+<div id="final-slide" class="hidden">
+  <div id="emoji-slide"></div>
+  <h1 id="final-text">I love you sooo much mero mutu ❤️</h1>
+</div>
+
+<!-- Audio -->
+<audio id="bg-music" src="my_song.mp3"></audio>
+
+<!-- Confetti library -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
